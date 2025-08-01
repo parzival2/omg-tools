@@ -271,6 +271,7 @@ class PlotLayer(object):
         if 'axis' in kwargs and not kwargs['axis']:
             plt.axis('off')
         fig.canvas.draw()
+        plt.pause(0.01)
 
     # ========================================================================
     # Post processing operations
